@@ -1,0 +1,17 @@
+# 运行产物 / 缓存
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器
+.idea/
+.vscode/
+
+# 私密配置与登录态（务必不要提交）
+.env
+default/zto_state.json
+default/zto_dify_session.json
+default/dify_api_calls.jsonl
+default/edge_profile_zto/
+*.log
